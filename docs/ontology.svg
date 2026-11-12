@@ -1,0 +1,365 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="632" height="1100.42" viewBox="0 0 632 1100.42" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, &#x27;Helvetica Neue&#x27;, Arial, &#x27;Liberation Sans&#x27;, sans-serif" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">LarixML · phylo</title>
+<desc id="figure-description">LarixML · phylo. Rank and scores over 0–100 above a matrix of 24 ontology methods, including 1 outside the reference library. Method similarity S is shown for every mapped established tool.</desc>
+<rect x="0.5" y="0.5" width="631" height="1099.42" fill="#ffffff" stroke="#d5dde1" rx="8"/>
+<text x="16" y="29.4" font-size="15" fill="#202c3a" font-weight="600">LarixML · phylo</text>
+<text x="16" y="53.68" font-size="13" fill="#202c3a">Rank 5 of 24 · Combined 80.5 (98 % of SOTA baseline) · Quality 94.3 · Speed 26.7</text>
+<text x="268" y="166.744" font-size="12" fill="#202c3a" font-weight="600" transform="rotate(-45 268 162.424)">LarixML</text>
+<text x="316" y="166.744" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 316 162.424)">VeryFastTree</text>
+<text x="348" y="166.744" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 348 162.424)">FastTree</text>
+<text x="380" y="166.744" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 380 162.424)">RAxML-NG (fast)</text>
+<text x="412" y="166.744" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 412 162.424)">IQ-TREE (fast)</text>
+<text x="444" y="166.744" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 444 162.424)">VeryFastTree (CUDA)</text>
+<text x="476" y="166.744" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 476 162.424)">IQ-TREE</text>
+<text x="240" y="192.744" font-size="12" fill="#202c3a" text-anchor="end">Rank of 24</text>
+<text x="268" y="192.744" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">5</text>
+<text x="316" y="192.744" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">3</text>
+<text x="348" y="192.744" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">4</text>
+<text x="380" y="192.744" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">18</text>
+<text x="412" y="192.744" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">–</text>
+<text x="444" y="192.744" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">–</text>
+<text x="476" y="192.744" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">–</text>
+<text x="240" y="232.744" font-size="12" fill="#202c3a" text-anchor="end">Combined · SOTA baseline 82.4</text>
+<text x="268" y="213.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">80</text>
+<rect x="255" y="221.424" width="20.93" height="14" fill="#202c3a" data-score-bar="combined"/>
+<path d="M276.424,217.424 L276.424,239.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M276.424,217.424 L276.424,239.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="217.42421113252678" data-height="22"/>
+<text x="316" y="213.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">84</text>
+<rect x="303" y="221.424" width="21.944" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M324.424,217.424 L324.424,239.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M324.424,217.424 L324.424,239.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="217.42421113252678" data-height="22"/>
+<text x="348" y="213.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">82</text>
+<rect x="335" y="221.424" width="21.242" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M356.424,217.424 L356.424,239.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M356.424,217.424 L356.424,239.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="217.42421113252678" data-height="22"/>
+<text x="380" y="213.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">50</text>
+<rect x="367" y="221.424" width="13" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M388.424,217.424 L388.424,239.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M388.424,217.424 L388.424,239.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="217.42421113252678" data-height="22"/>
+<text x="412" y="213.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">78</text>
+<rect x="399" y="221.424" width="20.332" height="14" fill="#c3ccd2" data-score-bar="combined"/>
+<path d="M420.424,217.424 L420.424,239.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M420.424,217.424 L420.424,239.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="217.42421113252678" data-height="22"/>
+<text x="444" y="213.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">0</text>
+<rect x="431" y="221.424" width="0" height="14" fill="#c3ccd2" data-score-bar="combined"/>
+<path d="M452.424,217.424 L452.424,239.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M452.424,217.424 L452.424,239.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="217.42421113252678" data-height="22"/>
+<text x="476" y="213.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">33</text>
+<rect x="463" y="221.424" width="8.476" height="14" fill="#c3ccd2" data-score-bar="combined"/>
+<path d="M484.424,217.424 L484.424,239.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M484.424,217.424 L484.424,239.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="217.42421113252678" data-height="22"/>
+<text x="240" y="276.744" font-size="12" fill="#202c3a" text-anchor="end">Quality · SOTA baseline 94.3</text>
+<text x="268" y="257.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">94</text>
+<rect x="255" y="265.424" width="24.518" height="14" fill="#202c3a" data-score-bar="quality"/>
+<path d="M279.518,261.424 L279.518,283.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M279.518,261.424 L279.518,283.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="261.4242111325268" data-height="22"/>
+<text x="316" y="257.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">94</text>
+<rect x="303" y="265.424" width="24.388" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M327.518,261.424 L327.518,283.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M327.518,261.424 L327.518,283.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="261.4242111325268" data-height="22"/>
+<text x="348" y="257.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">95</text>
+<rect x="335" y="265.424" width="24.596" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M359.518,261.424 L359.518,283.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M359.518,261.424 L359.518,283.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="261.4242111325268" data-height="22"/>
+<text x="380" y="257.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">62</text>
+<rect x="367" y="265.424" width="16.094" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M391.518,261.424 L391.518,283.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M391.518,261.424 L391.518,283.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="261.4242111325268" data-height="22"/>
+<text x="412" y="257.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">93</text>
+<rect x="399" y="265.424" width="24.102" height="14" fill="#c3ccd2" data-score-bar="quality"/>
+<path d="M423.518,261.424 L423.518,283.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M423.518,261.424 L423.518,283.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="261.4242111325268" data-height="22"/>
+<text x="444" y="257.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">0</text>
+<rect x="431" y="265.424" width="0" height="14" fill="#c3ccd2" data-score-bar="quality"/>
+<path d="M455.518,261.424 L455.518,283.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M455.518,261.424 L455.518,283.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="261.4242111325268" data-height="22"/>
+<text x="476" y="257.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">36</text>
+<rect x="463" y="265.424" width="9.412" height="14" fill="#c3ccd2" data-score-bar="quality"/>
+<path d="M487.518,261.424 L487.518,283.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M487.518,261.424 L487.518,283.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="261.4242111325268" data-height="22"/>
+<text x="240" y="320.744" font-size="12" fill="#202c3a" text-anchor="end">Speed · SOTA baseline 36.5</text>
+<text x="268" y="301.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">27</text>
+<rect x="255" y="309.424" width="6.942" height="14" fill="#202c3a" data-score-bar="speed"/>
+<path d="M264.49,305.424 L264.49,327.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M264.49,305.424 L264.49,327.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="305.4242111325268" data-height="22"/>
+<text x="316" y="301.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">50</text>
+<rect x="303" y="309.424" width="13" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M312.49,305.424 L312.49,327.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M312.49,305.424 L312.49,327.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="305.4242111325268" data-height="22"/>
+<text x="348" y="301.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">32</text>
+<rect x="335" y="309.424" width="8.268" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M344.49,305.424 L344.49,327.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M344.49,305.424 L344.49,327.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="305.4242111325268" data-height="22"/>
+<text x="380" y="301.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">3</text>
+<rect x="367" y="309.424" width="0.676" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M376.49,305.424 L376.49,327.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M376.49,305.424 L376.49,327.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="305.4242111325268" data-height="22"/>
+<text x="412" y="301.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">21</text>
+<rect x="399" y="309.424" width="5.512" height="14" fill="#c3ccd2" data-score-bar="speed"/>
+<path d="M408.49,305.424 L408.49,327.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M408.49,305.424 L408.49,327.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="305.4242111325268" data-height="22"/>
+<text x="444" y="301.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">0</text>
+<rect x="431" y="309.424" width="0" height="14" fill="#c3ccd2" data-score-bar="speed"/>
+<path d="M440.49,305.424 L440.49,327.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M440.49,305.424 L440.49,327.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="305.4242111325268" data-height="22"/>
+<text x="476" y="301.424" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">20</text>
+<rect x="463" y="309.424" width="5.2" height="14" fill="#c3ccd2" data-score-bar="speed"/>
+<path d="M472.49,305.424 L472.49,327.424" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M472.49,305.424 L472.49,327.424" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="305.4242111325268" data-height="22"/>
+<text x="240" y="360.744" font-size="12" fill="#202c3a" text-anchor="end">Method similarity S to LarixML</text>
+<text x="316" y="360.384" font-size="11" fill="#202c3a" text-anchor="middle">0.64</text>
+<text x="348" y="360.384" font-size="11" fill="#202c3a" text-anchor="middle">0.64</text>
+<text x="380" y="360.384" font-size="11" fill="#202c3a" text-anchor="middle">0.66</text>
+<text x="412" y="360.384" font-size="11" fill="#202c3a" text-anchor="middle">0.81</text>
+<text x="444" y="360.384" font-size="11" fill="#202c3a" text-anchor="middle">0.64</text>
+<text x="476" y="360.384" font-size="11" fill="#202c3a" text-anchor="middle">n/a</text>
+<path d="M16,374.424 L616,374.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="390.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Distance estimation</text>
+<g data-method="distance_estimation/pairwise_distance/pairwise_sequence_distance">
+<text x="240" y="410.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Pairwise sequence distance</text>
+<rect x="262.5" y="400.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="400.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="400.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="406.424" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="406.424" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="400.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="distance_estimation/profile_distance/profile_node_distance">
+<text x="240" y="432.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Profile node distance</text>
+<circle cx="268" cy="428.424" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="422.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="422.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="428.424" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="428.424" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="422.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<path d="M16,436.424 L616,436.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="452.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Starting tree</text>
+<g data-method="starting_tree/distance_based/neighbor_joining">
+<text x="240" y="472.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Neighbor joining</text>
+<rect x="262.5" y="462.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<circle cx="316" cy="468.424" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="468.424" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="468.424" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="462.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="468.424" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="starting_tree/distance_based/top_hits_neighbor_joining">
+<text x="240" y="494.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Top hits neighbor joining</text>
+<circle cx="268" cy="490.424" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="484.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="484.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="490.424" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="490.424" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="484.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="starting_tree/parsimony_based/stepwise_addition_parsimony">
+<text x="240" y="510.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Stepwise addition parsimony</text>
+<circle cx="268" cy="506.424" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="506.424" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="506.424" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="500.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="500.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="506.424" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,514.424 L616,514.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="530.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Substitution model</text>
+<g data-method="substitution_model/nucleotide_model/general_time_reversible">
+<text x="240" y="550.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">General time reversible</text>
+<rect x="262.5" y="540.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="540.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="540.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="540.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="540.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="540.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="substitution_model/amino_acid_model/empirical_amino_acid_matrix">
+<text x="240" y="566.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Empirical amino acid matrix</text>
+<rect x="262.5" y="556.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="556.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="556.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="556.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="556.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="556.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="substitution_model/state_frequencies/state_frequency_estimation">
+<text x="240" y="582.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">State frequency estimation</text>
+<rect x="262.5" y="572.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="572.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="572.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="572.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="572.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="572.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="substitution_model/nucleotide_model/restricted_nucleotide_model">
+<text x="240" y="604.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Restricted nucleotide model</text>
+<circle cx="268" cy="600.424" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="594.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="594.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="600.424" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="600.424" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="594.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<path d="M16,608.424 L616,608.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="624.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Rate heterogeneity</text>
+<g data-method="rate_heterogeneity/parametric_rate_distribution/discrete_gamma">
+<text x="240" y="644.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Discrete gamma</text>
+<rect x="262.5" y="634.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="634.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="634.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="634.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="634.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="634.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="rate_heterogeneity/site_specific_rates/per_site_rate_categories">
+<text x="240" y="666.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Per site rate categories</text>
+<circle cx="268" cy="662.424" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="656.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="656.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="662.424" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="662.424" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="656.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<path d="M16,670.424 L616,670.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="686.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Likelihood evaluation</text>
+<g data-method="likelihood_evaluation/exact_evaluation/felsenstein_pruning">
+<text x="240" y="706.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Felsenstein pruning</text>
+<rect x="262.5" y="696.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="696.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="696.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="696.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="696.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="696.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="likelihood_evaluation/approximate_evaluation/local_move_scoring">
+<text x="240" y="722.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Local move scoring</text>
+<rect x="262.5" y="712.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="712.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="712.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="712.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="712.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="712.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="likelihood_evaluation/substitute_objective/minimum_evolution">
+<text x="240" y="744.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Minimum evolution</text>
+<circle cx="268" cy="740.424" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="734.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="734.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="740.424" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="740.424" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="734.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<path d="M16,748.424 L616,748.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="764.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Topology search</text>
+<g data-method="topology_search/stochastic_search/iterated_perturbation_search">
+<text x="240" y="784.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="600">Iterated perturbation search</text>
+<rect x="262.5" y="774.924" width="11" height="11" transform="rotate(45 268 780.424)" fill="#D55E00"/>
+<circle cx="316" cy="780.424" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="780.424" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="780.424" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="780.424" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="780.424" r="1.5" fill="#d5dde1"/>
+<text x="500" y="784.384" font-size="11" fill="#56657a">published in field</text>
+</g>
+<g data-method="topology_search/local_rearrangement/spr_hill_climbing">
+<text x="240" y="800.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Spr hill climbing</text>
+<rect x="262.5" y="790.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="790.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="790.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="790.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="790.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="790.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="topology_search/local_rearrangement/nni_hill_climbing">
+<text x="240" y="816.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Nni hill climbing</text>
+<rect x="262.5" y="806.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="806.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="806.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="812.424" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="806.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="806.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="topology_search/multi_start/independent_multi_start">
+<text x="240" y="838.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Independent multi start</text>
+<circle cx="268" cy="834.424" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="834.424" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="834.424" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="834.424" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="828.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="834.424" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="topology_search/search_control/statistical_early_stopping">
+<text x="240" y="854.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Statistical early stopping</text>
+<circle cx="268" cy="850.424" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="850.424" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="850.424" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="844.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="850.424" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="850.424" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,858.424 L616,858.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="874.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Parameter optimisation</text>
+<g data-method="parameter_optimisation/univariate_search/brent_search">
+<text x="240" y="894.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Brent search</text>
+<rect x="262.5" y="884.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="884.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="884.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="884.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="884.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="884.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="parameter_optimisation/schedule/alternating_rounds">
+<text x="240" y="910.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Alternating rounds</text>
+<rect x="262.5" y="900.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="900.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="900.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="900.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="900.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="900.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="parameter_optimisation/univariate_search/newton_raphson">
+<text x="240" y="926.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Newton raphson</text>
+<rect x="262.5" y="916.924" width="11" height="11" fill="#202c3a" rx="2"/>
+<circle cx="316" cy="922.424" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="922.424" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="916.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="916.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="922.424" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="parameter_optimisation/multivariate_search/quasi_newton">
+<text x="240" y="948.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Quasi newton</text>
+<circle cx="268" cy="944.424" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="944.424" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="944.424" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="938.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="938.924" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="944.424" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,952.424 L616,952.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="968.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Model selection</text>
+<text x="268" y="968.384" font-size="11" fill="#56657a" text-anchor="middle">none</text>
+<path d="M16,976.424 L616,976.424" fill="none" stroke="#d5dde1"/>
+<text x="16" y="992.744" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Branch support</text>
+<text x="268" y="992.384" font-size="11" fill="#56657a" text-anchor="middle">none</text>
+<g data-method="branch_support/local_likelihood_test/approximate_lrt">
+<text x="240" y="1012.74" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Approximate lrt</text>
+<circle cx="268" cy="1008.42" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="1002.92" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="1002.92" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="1008.42" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="1008.42" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="1002.92" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<path d="M294,170.424 L294,1016.42" fill="none" stroke="#d5dde1"/>
+<rect x="16" y="1028.92" width="11" height="11" transform="rotate(45 21.5 1034.42)" fill="#D55E00"/>
+<text x="34" y="1038.38" font-size="11" fill="#56657a" data-key="diamond">outside the reference library</text>
+<rect x="209.813" y="1028.92" width="11" height="11" fill="#202c3a" rx="2"/>
+<text x="227.813" y="1038.38" font-size="11" fill="#56657a" data-key="square">this tool&#x27;s shared method</text>
+<rect x="387.152" y="1028.92" width="11" height="11" fill="#7d8a97" rx="2"/>
+<text x="405.152" y="1038.38" font-size="11" fill="#56657a" data-key="square">established tool</text>
+<circle cx="518.511" cy="1034.42" r="1.5" fill="#d5dde1"/>
+<text x="531.011" y="1038.38" font-size="11" fill="#56657a" data-key="dot">not used</text>
+<path d="M21.5,1047.42 L21.5,1061.42" fill="none" stroke="#202c3a" stroke-width="1.5"/>
+<text x="34" y="1058.38" font-size="11" fill="#56657a" data-key="baseline">SOTA baseline (Leading SOTA tools)</text>
+<text x="16" y="1084.38" font-size="11" fill="#56657a">LLM-mapped on a draft ontology; not a novelty or quality score. Scores of 2026-11-11.</text>
+</svg>

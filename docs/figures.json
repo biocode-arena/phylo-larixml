@@ -1,0 +1,27 @@
+{
+  "flow_has_accent_key": true,
+  "flow_stage_count": 13,
+  "flow_stage_titles": [
+    "Read and encode the alignment",
+    "Set the DNA model",
+    "Set the protein model",
+    "Set site rates",
+    "Compare pairs",
+    "Build the starting tree",
+    "Compute the tree likelihood",
+    "Fit initial branch lengths",
+    "Alternate parameter fits",
+    "Swap neighbouring subtrees",
+    "Prune and regraft subtrees",
+    "Perturb site weights",
+    "Refit and write the tree"
+  ],
+  "tool": "LarixML",
+  "category": "phylo",
+  "ontology_task": "phylo",
+  "feed_date": "2026-11-11",
+  "ontology_row_count": 24,
+  "tool_method_count": 14,
+  "ontology_outside_count": 1,
+  "ontology_alt": "LarixML ranks 5 of 24 in phylo (Combined 80.5, SOTA baseline 82.4). It uses 14 ontology methods; 1 are outside the reference library (1 published in field)."
+}
