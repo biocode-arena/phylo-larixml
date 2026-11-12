@@ -654,7 +654,7 @@
     {
       "id": "spr",
       "title": "Prune and regraft subtrees",
-      "detail": "Screen SPR moves; fit best; ≤40 rounds, radius 5 up to 10 or 15; save tree.",
+      "detail": "Screen SPR moves; fit the best moves; ≤40 rounds, radius 5 up to 10 or 15; save tree.",
       "methods": [
         "likelihood_evaluation/approximate_evaluation/local_move_scoring",
         "topology_search/local_rearrangement/spr_hill_climbing"
@@ -764,7 +764,7 @@
     {
       "id": "perturb",
       "title": "Perturb site weights",
-      "detail": "Add Binomial(w,0.3); search, restore weights, search; keep gains, then SPR.",
+      "detail": "Add Binomial(w,0.3) to weight w; search, restore weights, search; keep gains, then SPR.",
       "methods": [
         "topology_search/stochastic_search/iterated_perturbation_search"
       ],

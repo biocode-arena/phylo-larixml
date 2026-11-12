@@ -97,16 +97,16 @@
 <rect x="16" y="1147" width="316" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6"/>
 <text x="28" y="1166.96" font-size="11" fill="#56657a" font-weight="600">Likelihood evaluation · Topology search</text>
 <text x="28" y="1189.04" font-size="14" fill="#202c3a" font-weight="600">Prune and regraft subtrees</text>
-<text x="28" y="1209.32" font-size="12" fill="#56657a">Screen SPR moves; fit best; ≤40 rounds, radius</text>
-<text x="28" y="1224.32" font-size="12" fill="#56657a">5 up to 10 or 15; save tree.</text>
+<text x="28" y="1209.32" font-size="12" fill="#56657a">Screen SPR moves; fit the best moves; ≤40</text>
+<text x="28" y="1224.32" font-size="12" fill="#56657a">rounds, radius 5 up to 10 or 15; save tree.</text>
 </g>
 <g data-stage="perturb">
 <rect x="16" y="1260" width="316" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
 <rect x="28" y="1272" width="8" height="8" transform="rotate(45 32 1276)" fill="#D55E00"/>
 <text x="40" y="1279.96" font-size="11" fill="#56657a" font-weight="600">Topology search · If n≥5; moves/n≥0.005</text>
 <text x="28" y="1302.04" font-size="14" fill="#202c3a" font-weight="600">Perturb site weights</text>
-<text x="28" y="1322.32" font-size="12" fill="#56657a">Add Binomial(w,0.3); search, restore weights,</text>
-<text x="28" y="1337.32" font-size="12" fill="#56657a">search; keep gains, then SPR.</text>
+<text x="28" y="1322.32" font-size="12" fill="#56657a">Add Binomial(w,0.3) to weight w; search,</text>
+<text x="28" y="1337.32" font-size="12" fill="#56657a">restore weights, search; keep gains, then SPR.</text>
 </g>
 <g data-stage="finish">
 <rect x="16" y="1373" width="316" height="68" fill="#ffffff" stroke="#c3ccd2" rx="6"/>

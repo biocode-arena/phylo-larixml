@@ -22,12 +22,12 @@ Rank 5 of 24 in the phylo Software Ranking, feed of 2026-11-11.
 
 *Figure 1. How LarixML works. Steps of the default run in the benchmark, summarised by an LLM from the benchmarked source, each anchored to code lines. Tags name the ontology slot. ◆ step uses a method outside the reference library (figure 2).*
 
-LarixML compresses FASTA columns into weighted patterns, represents partial ambiguity as state sets, and starts from BIONJ using gamma-corrected distances.
-Scaled pruning with lazily oriented conditional-likelihood vectors evaluates GTR with empirical DNA frequencies or bundled LG protein parameters, each with four gamma categories.
-Brent searches fit model parameters, and safeguarded Newton steps fit branch lengths.
-Nearest-neighbor interchange evaluates both local alternatives; radius-limited subtree pruning and regrafting ranks candidates with provisional branch lengths, then optimizes three local branches before accepting an improvement.
-When prior search activity warrants it, a ratchet perturbs site weights, searches under perturbed and restored weights, and retains improvements, using parallel search islands when at least two threads are available and the per-pattern work and memory allow it.
-It writes an unrooted Newick tree with branch lengths.
+- Start from BIONJ using gamma-corrected distances on compressed weighted patterns
+- Evaluate GTR with empirical DNA frequencies or bundled LG protein parameters, each with four gamma categories
+- Fit model parameters with Brent searches and branch lengths with safeguarded Newton steps
+- Search nearest-neighbor interchange and radius-limited subtree pruning and regrafting with three-branch optimization
+- Perturb site weights when prior search warrants it; parallel islands require at least two threads and available memory
+- Output an unrooted Newick tree with branch lengths
 
 ## Design compared with established tools
 
