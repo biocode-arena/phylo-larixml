@@ -31,7 +31,7 @@ It writes an unrooted Newick tree with branch lengths.
 
 ## Design compared with established tools
 
-![LarixML ranks 5 of 24 in phylo (Combined 80.5, SOTA baseline 82.4). It uses 14 ontology methods; 1 are outside the reference library (1 published in field).](docs/ontology.svg)
+![LarixML ranks 5 of 24 in phylo (Combined 80.5, SOTA baseline 82.4). It uses 14 ontology methods; 1 is outside the reference library (1 published in field).](docs/ontology.svg)
 
 *Figure 2. LarixML beside the established phylo tools. Top: rank and the three scores (0–100); a dark tick on each bar marks the SOTA baseline (Leading SOTA tools). Below: the ontology methods each tool uses, mapped by an LLM onto a draft ontology, and S, their method-level similarity to LarixML. Shared methods show design resemblance, not copying, quality or novelty; a method outside the reference library can still be published or textbook.*
 

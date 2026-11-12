@@ -318,7 +318,7 @@
 <rect x="438.5" y="900.924" width="11" height="11" fill="#7d8a97" rx="2"/>
 </g>
 <g data-method="parameter_optimisation/univariate_search/newton_raphson">
-<text x="240" y="926.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Newton raphson</text>
+<text x="240" y="926.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Newton Raphson</text>
 <rect x="262.5" y="916.924" width="11" height="11" fill="#202c3a" rx="2"/>
 <circle cx="316" cy="922.424" r="1.5" fill="#d5dde1"/>
 <circle cx="348" cy="922.424" r="1.5" fill="#d5dde1"/>
@@ -327,7 +327,7 @@
 <circle cx="444" cy="922.424" r="1.5" fill="#d5dde1"/>
 </g>
 <g data-method="parameter_optimisation/multivariate_search/quasi_newton">
-<text x="240" y="948.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Quasi newton</text>
+<text x="240" y="948.744" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Quasi Newton</text>
 <circle cx="268" cy="944.424" r="1.5" fill="#d5dde1"/>
 <circle cx="316" cy="944.424" r="1.5" fill="#d5dde1"/>
 <circle cx="348" cy="944.424" r="1.5" fill="#d5dde1"/>
@@ -361,5 +361,7 @@
 <text x="531.011" y="1038.38" font-size="11" fill="#56657a" data-key="dot">not used</text>
 <path d="M21.5,1047.42 L21.5,1061.42" fill="none" stroke="#202c3a" stroke-width="1.5"/>
 <text x="34" y="1058.38" font-size="11" fill="#56657a" data-key="baseline">SOTA baseline (Leading SOTA tools)</text>
+<rect x="259.691" y="1048.92" width="11" height="11" fill="#c3ccd2" rx="2"/>
+<text x="277.691" y="1058.38" font-size="11" fill="#56657a" data-key="square">not ranked (incomplete core datasets)</text>
 <text x="16" y="1084.38" font-size="11" fill="#56657a">LLM-mapped on a draft ontology; not a novelty or quality score. Scores of 2026-11-11.</text>
 </svg>

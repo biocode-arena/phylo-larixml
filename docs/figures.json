@@ -23,5 +23,5 @@
   "ontology_row_count": 24,
   "tool_method_count": 14,
   "ontology_outside_count": 1,
-  "ontology_alt": "LarixML ranks 5 of 24 in phylo (Combined 80.5, SOTA baseline 82.4). It uses 14 ontology methods; 1 are outside the reference library (1 published in field)."
+  "ontology_alt": "LarixML ranks 5 of 24 in phylo (Combined 80.5, SOTA baseline 82.4). It uses 14 ontology methods; 1 is outside the reference library (1 published in field)."
 }
